@@ -1,16 +1,24 @@
 import {Page} from "../Page.js";
 import {
 	btn,
-	checkbox, comp, DateField, datefield, DateInterval, daterangefield, DateTime, durationfield,
+	checkbox,
+	comp,
+	datefield,
+	DateInterval,
+	daterangefield,
+	DateTime,
+	datetimefield,
+	DateTimeField,
+	durationfield,
 	fieldset,
 	form,
-	Form as GouiForm,
-	numberfield,
+	hr,
 	p,
+	radio,
 	tbar,
-	TextField,
-	datetimefield, timefield,
-	Window, DateTimeField, radio, TimeField, hr
+	timefield,
+	TimeField,
+	Window
 } from "@intermesh/goui";
 
 
@@ -79,10 +87,7 @@ export class DateTimePage extends Page {
 						}
 					}),
 
-
-
-					hr(), //for breaking to next line
-
+					hr(),
 
 					timefield({
 						name: "time",
